@@ -145,7 +145,15 @@ section { padding: 88px 0; }
 .grid > * { min-width: 0; }
 .photo-ph.square { aspect-ratio: 1 / 1; min-height: 0; }
 .photo-ph.leaf { background-color: var(--leaf-soft); color: var(--leaf); outline-color: rgba(63, 107, 69, .35); }
-.photo-real { border-radius: var(--radius); object-fit: cover; width: 100%; }
+.photo-real { border-radius: var(--radius); object-fit: cover; width: 100%; background: var(--berry-soft); }
+.photo-real.tall { aspect-ratio: 4 / 5; }
+.photo-real.wide { aspect-ratio: 16 / 10; }
+.photo-real.square { aspect-ratio: 1 / 1; }
+.card > .photo-real:first-child {
+  width: calc(100% + 3.2rem); max-width: none; margin: -1.6rem -1.6rem 1.4rem;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+.gallery img { width: 100%; border-radius: var(--radius); }
 
 /* ---------- Cards & grids ---------- */
 .grid { display: grid; gap: 1.6rem; }
